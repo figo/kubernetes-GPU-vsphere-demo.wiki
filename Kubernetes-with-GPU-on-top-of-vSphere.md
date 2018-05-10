@@ -5,7 +5,7 @@ so that you could easily deploy machine learning workloads on the cluster.
  1. Physical server with supported NVIDIA GPU installed (AMD can be supported also, but let target NVIDIA on this page)
  2. vSphere (6.5 / 6.7) image ready to install
 
-
+![arch](https://github.com/figo/kubernetes-GPU-vsphere-demo/blob/master/architecture.png)
 
 **Here are the detail steps:**
 1. Install ESX on host, and install vCenter  
